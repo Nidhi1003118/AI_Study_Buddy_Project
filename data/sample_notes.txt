@@ -1,0 +1,20 @@
+Machine Learning is a part of Artificial Intelligence.
+It helps computers learn from data and improve automatically.
+
+Instead of writing rules, we give data to the system.
+The system finds patterns and makes decisions.
+
+Examples of Machine Learning:
+- Email spam detection
+- Recommendation systems (Netflix, YouTube)
+- Face recognition
+- Voice assistants
+
+Machine Learning is used in many fields like:
+- Education
+- Healthcare
+- Banking
+- Marketing
+- Security
+
+It makes systems smarter and faster.

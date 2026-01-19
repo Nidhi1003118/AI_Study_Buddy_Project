@@ -1,0 +1,34 @@
+{
+  "machine learning": [
+    {
+      "question": "What is Machine Learning?",
+      "options": [
+        "A type of computer hardware",
+        "A method that allows computers to learn from data",
+        "A mobile application",
+        "An internet service"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of these is an example of Machine Learning?",
+      "options": [
+        "Calculator",
+        "Text Editor",
+        "Email Spam Filter",
+        "Notepad"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Machine Learning is a part of which field?",
+      "options": [
+        "Biology",
+        "Artificial Intelligence",
+        "Chemistry",
+        "Physics"
+      ],
+      "answer": 1
+    }
+  ]
+}
