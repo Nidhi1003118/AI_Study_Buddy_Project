@@ -1,10 +1,10 @@
 streamlit
 pandas
 plotly
-openai
+groq
 python-dotenv
 Pillow
 requests
 PyMuPDF
+PyPDF2
 bcrypt
-groq
